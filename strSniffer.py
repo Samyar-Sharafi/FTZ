@@ -134,8 +134,6 @@ def main(target, render=True):
 
         console.print(table) if render == True else ...
 
-        address = hex(offset)
-
     # =========================
     # Interactive entry point
     # =========================
@@ -146,6 +144,7 @@ def main(target, render=True):
             print("Invalid file path. Try again, detective.")
             exit(1)
 
+        global hits
         strings = extract_strings(path)
         hits = find_keywords(strings)
         hits = sort_hits(hits)
