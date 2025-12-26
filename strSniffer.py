@@ -47,7 +47,7 @@ KEYWORDS = {
 }
 
 
-def main(target):
+def main(target, render=True):
 
     # =========================
     # Category priority (ORDER)
@@ -132,7 +132,9 @@ def main(target):
         for category, keyword, offset, string in hits:
             table.add_row(category, keyword, hex(offset), string)
 
-        console.print(table)
+        console.print(table) if render == True else ...
+
+        address = hex(offset)
 
     # =========================
     # Interactive entry point
